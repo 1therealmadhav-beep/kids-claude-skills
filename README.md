@@ -6,6 +6,8 @@ Two reusable Claude Code skills are included:
 - `kids-youtube-content` plans and drafts child-friendly YouTube channel content.
 - `local-computer-use` guides safe, user-directed work with files and apps on the local computer.
 
+The channel logo is available as an editable vector at [`assets/ai-raw-flow-logo.svg`](assets/ai-raw-flow-logo.svg).
+
 ## Install
 
 Copy the `.claude/skills/` directory into the root of a repository, or copy any individual skill directory into your personal `~/.claude/skills/` directory. Claude Code discovers each skill from its `SKILL.md` file.
