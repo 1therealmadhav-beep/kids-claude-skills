@@ -6,7 +6,11 @@ Two reusable Claude Code skills are included:
 - `kids-youtube-content` plans and drafts child-friendly YouTube channel content.
 - `local-computer-use` guides safe, user-directed work with files and apps on the local computer.
 
-The channel logo is available as an editable vector at [`assets/ai-raw-flow-logo.svg`](assets/ai-raw-flow-logo.svg).
+The channel artwork is available as editable SVG vectors:
+
+- [Horizontal logo](assets/ai-raw-flow-logo.svg) — 1200 × 400.
+- [Square logo](assets/ai-raw-flow-logo-square.svg) — 1024 × 1024.
+- [YouTube channel banner](assets/ai-raw-flow-youtube-banner.svg) — 2560 × 1440. Keep important text in YouTube's centered safe area.
 
 ## Install
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">AI RAW FLOW square channel logo</title>
+  <desc id="description">A haunted haveli arch beneath a red moon, framed by banyan roots, with the AI RAW FLOW name.</desc>
+  <defs>
+    <linearGradient id="frame" x1="206" y1="170" x2="818" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9B66F"/>
+      <stop offset=".5" stop-color="#A83232"/>
+      <stop offset="1" stop-color="#66252D"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="416" y1="218" x2="606" y2="398" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D45548"/>
+      <stop offset="1" stop-color="#741F2D"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="249" y1="761" x2="778" y2="842" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4B77D"/>
+      <stop offset=".55" stop-color="#C95B50"/>
+      <stop offset="1" stop-color="#8E3040"/>
+    </linearGradient>
+  </defs>
+  <circle cx="512" cy="440" r="340" fill="#111016" stroke="url(#frame)" stroke-width="15"/>
+  <circle cx="512" cy="440" r="320" stroke="#D0B276" stroke-width="2" opacity=".55"/>
+  <circle cx="630" cy="270" r="83" fill="url(#moon)"/>
+
+  <path d="M288 682V447c0-124 100-224 224-224 67 0 127 29 169 75-36-17-72-25-109-25-109 0-197 88-197 197v212H288Z" fill="#D1B373" opacity=".9"/>
+  <path d="M329 682V447c0-101 82-183 183-183s183 82 183 183v235H329Z" fill="#21181A" stroke="#9B3540" stroke-width="9"/>
+  <path d="M375 682V447c0-76 61-137 137-137s137 61 137 137v235h-34V447c0-57-46-103-103-103s-103 46-103 103v235h-34Z" fill="#543033"/>
+  <path d="M414 682V447c0-54 44-98 98-98s98 44 98 98v235H414Z" fill="#0C0D12"/>
+  <path d="M435 682V447c0-42 35-77 77-77s77 35 77 77v235" stroke="#BD4B48" stroke-width="7" opacity=".85"/>
+  <path d="M512 510v172" stroke="#E4C681" stroke-width="5" opacity=".8"/>
+  <circle cx="512" cy="558" r="8" fill="#E4C681"/>
+
+  <path d="M349 248c32 11 47 28 51 55 4 22 1 43 18 58-33-4-56-29-61-57-4-19-7-36-27-48 6-4 11-6 19-8Z" fill="#B9955D"/>
+  <path d="M374 274c-33 15-52 34-58 64m90-28c-25 23-34 45-30 75m-81-62c-8 29-2 49 17 68m90-40c8 23 5 41-8 60" stroke="#B9955D" stroke-width="9" stroke-linecap="round"/>
+  <path d="M280 729h464" stroke="url(#frame)" stroke-width="5" opacity=".8"/>
+  <path d="m315 744 13 13-13 13-13-13 13-13Zm394 0 13 13-13 13-13-13 13-13Z" fill="#BE985C"/>
+
+  <text x="512" y="846" text-anchor="middle" fill="#F0E7D7" font-family="Inter, Montserrat, Arial, sans-serif" font-size="57" font-weight="800" letter-spacing="5">AI RAW</text>
+  <text x="512" y="922" text-anchor="middle" fill="url(#wordmark)" font-family="Inter, Montserrat, Arial, sans-serif" font-size="67" font-weight="800" letter-spacing="15">FLOW</text>
+</svg>
