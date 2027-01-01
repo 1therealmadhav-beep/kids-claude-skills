@@ -1,29 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="title description">
-  <title id="title">AI RAW FLOW channel logo</title>
-  <desc id="description">A colorful flowing wave and play symbol beside the words AI RAW FLOW.</desc>
+  <title id="title">AI RAW FLOW — Desi horror channel logo</title>
+  <desc id="description">A haunted haveli arch, blood-red moon, and banyan roots introduce the AI RAW FLOW Desi horror channel.</desc>
   <defs>
-    <linearGradient id="flow" x1="76" y1="70" x2="351" y2="330" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#35E0C1"/>
-      <stop offset=".52" stop-color="#4B8DFF"/>
-      <stop offset="1" stop-color="#9B5CFF"/>
+    <linearGradient id="frame" x1="58" y1="53" x2="351" y2="347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9B66F"/>
+      <stop offset=".48" stop-color="#A83232"/>
+      <stop offset="1" stop-color="#66252D"/>
     </linearGradient>
-    <linearGradient id="wordmark" x1="687" y1="110" x2="1115" y2="286" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#23BFA9"/>
-      <stop offset=".52" stop-color="#437BFA"/>
-      <stop offset="1" stop-color="#9256E8"/>
+    <linearGradient id="horizon" x1="93" y1="128" x2="284" y2="289" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C53B39"/>
+      <stop offset="1" stop-color="#741F2D"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="420" y1="198" x2="1048" y2="294" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4B77D"/>
+      <stop offset=".55" stop-color="#C95B50"/>
+      <stop offset="1" stop-color="#8E3040"/>
     </linearGradient>
   </defs>
 
-  <g stroke="url(#flow)" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M200 37c90 0 163 73 163 163s-73 163-163 163S37 290 37 200" stroke-width="15"/>
-    <path d="M38 169c42-3 58-43 97-43 44 0 55 54 99 54 31 0 44-25 72-37" stroke-width="17"/>
-    <path d="M39 224c40 3 55 40 95 40 43 0 58-46 98-46 30 0 45 21 73 33" stroke-width="17"/>
-    <path d="m190 159 56 41-56 41v-82Z" fill="url(#flow)" stroke="white" stroke-width="7"/>
-  </g>
-  <circle cx="200" cy="200" r="13" fill="#17243B" opacity=".92"/>
+  <circle cx="200" cy="200" r="165" fill="#111016" stroke="url(#frame)" stroke-width="9"/>
+  <circle cx="200" cy="200" r="151" stroke="#D0B276" stroke-width="1.5" opacity=".55"/>
 
-  <text x="424" y="188" fill="#18243A" font-family="Inter, Montserrat, Arial, sans-serif" font-size="89" font-weight="800" letter-spacing="3">AI</text>
-  <text x="548" y="188" fill="#18243A" font-family="Inter, Montserrat, Arial, sans-serif" font-size="89" font-weight="800" letter-spacing="3">RAW</text>
-  <text x="424" y="291" fill="url(#wordmark)" font-family="Inter, Montserrat, Arial, sans-serif" font-size="91" font-weight="800" letter-spacing="12">FLOW</text>
-  <path d="M430 319h590" stroke="url(#wordmark)" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <circle cx="252" cy="119" r="38" fill="url(#horizon)"/>
+  <path d="M92 275V187c0-59 48-107 108-107 31 0 59 13 79 34-16-9-33-13-52-13-54 0-98 44-98 98v76H92Z" fill="#D1B373" opacity=".88"/>
+  <path d="M112 275v-88c0-48 39-87 88-87s88 39 88 87v88H112Z" fill="#21181A" stroke="#9B3540" stroke-width="4"/>
+  <path d="M135 275v-87c0-36 29-65 65-65s65 29 65 65v87h-15v-86c0-28-22-50-50-50s-50 22-50 50v86h-15Z" fill="#543033"/>
+  <path d="M150 275v-86c0-28 22-50 50-50s50 22 50 50v86h-100Z" fill="#0C0D12"/>
+  <path d="M160 275v-86c0-22 18-40 40-40s40 18 40 40v86" stroke="#BD4B48" stroke-width="3" opacity=".8"/>
+  <path d="M200 205v70" stroke="#E4C681" stroke-width="2" opacity=".75"/>
+  <circle cx="200" cy="224" r="3" fill="#E4C681"/>
+
+  <path d="M122 91c15 6 22 13 24 26 2 10 0 20 8 26-15-2-26-13-28-26-2-9-3-17-12-22 3-2 5-3 8-4Z" fill="#B9955D"/>
+  <path d="M133 103c-16 7-25 16-28 30m42-10c-12 11-16 21-14 35m-39-29c-4 14-1 24 8 33m43-20c4 11 2 20-4 29" stroke="#B9955D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M78 299h244" stroke="url(#frame)" stroke-width="2" opacity=".75"/>
+  <path d="m93 310 7 7-7 7-7-7 7-7Zm214 0 7 7-7 7-7-7 7-7Z" fill="#BE985C"/>
+
+  <text x="414" y="188" fill="#F0E7D7" font-family="Inter, Montserrat, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="3">AI</text>
+  <text x="535" y="188" fill="#F0E7D7" font-family="Inter, Montserrat, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="3">RAW</text>
+  <text x="414" y="288" fill="url(#wordmark)" font-family="Inter, Montserrat, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="11">FLOW</text>
+  <path d="M420 315h570" stroke="url(#wordmark)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <text x="1008" y="317" fill="#D3B978" font-family="Inter, Montserrat, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="5">DESI HORROR</text>
 </svg>
